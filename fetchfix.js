@@ -71,7 +71,7 @@
     		return response;
     	}
     
-    	regex = /^api\/recommendations\/.*$/;
+    	regex = /^api\\/recommendations\\/.*$/;
     	if (url.startsWith("api/recommendations")) {
     		try {
     			extHelper_responseData = await response.clone().json();
