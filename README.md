@@ -12,13 +12,22 @@ I simply made sure that it was available via TAMPERMONKEY
 
 ######################################################################################
 
-## Install Scipt: https://raw.githubusercontent.com/Christof121/VineFetchFix/main/main.user.js
+## Install Script: https://raw.githubusercontent.com/Christof121/VineFetchFix/main/main.user.js
+
+Quick test: after installing the userscript in Tampermonkey, open a Vine page (for example https://www.amazon.de/vine/) and paste the message listener below into the page console to observe events emitted by the injected script:
+
+```js
+window.addEventListener('message', e => {
+	if (e.source !== window) return;
+	console.log('[vine-msg]', e.data.type, e.data.data || e.data.text);
+});
+```
 
 
 ## Changelog:
 
 #### 1.1
-* Moved Code to seperate File to import inside other Tampermonkey Scripts using // @require
+* Moved code to separate file to import inside other Tampermonkey scripts using // @require
 
 #### 1.0
 * Initial commit
