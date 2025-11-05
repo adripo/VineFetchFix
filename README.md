@@ -26,6 +26,13 @@ window.addEventListener('message', e => {
 
 ## Changelog:
 
+#### 1.2
+* Removed accidental injection/fence corruption in fetchfix.js
+* Hardened JSON parsing and made response handling resilient to malformed responses
+* Fixed console messages and prevented implicit global variables
+* Updated README with testing notes and added extra @match coverage in header
+
+
 #### 1.1
 * Moved code to separate file to import inside other Tampermonkey scripts using // @require
 
